@@ -24,9 +24,9 @@ After Jeffrey has reviewed and contributed to a project and approves it for publ
 Copy `.env.example` to `.env.local`. Configure only details Jeffrey has approved for public sharing.
 
 - Verify jobs, dates, responsibilities, education, certifications, and skills against Jeffrey’s actual résumé before editing `src/profile.ts`.
-- Set `VITE_RESUME_URL=/resume.pdf` after placing the approved PDF at `public/resume.pdf`, or provide an approved public HTTPS PDF URL.
+- The site uses `public/resume.pdf` by default. Replace it with an approved public copy, or set `VITE_RESUME_URL` to an approved public HTTPS PDF URL.
 - Set `VITE_CONTACT_EMAIL` to enable the email link and form. The form opens a draft in the visitor’s email app. The visitor sends it there.
-- Set `VITE_LINKEDIN_URL` after verifying that the public profile works and belongs to Jeffrey.
+- The site links to Jeffrey’s verified public LinkedIn profile by default. Use `VITE_LINKEDIN_URL` to replace it after verifying the new URL.
 - Set `VITE_OPEN_TO_REMOTE=true` only after Jeffrey confirms his availability.
 - Replace the abstract hero with a real portrait only if Jeffrey provides one and approves its use. Update `public/images/social.jpg` to replace the default sharing image.
 

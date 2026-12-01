@@ -60,6 +60,6 @@ export default defineConfig(({ command, mode }) => {
   return {
     publicDir: command === 'build' ? false : 'public',
     define: { __PUBLISHED_PROJECTS__: JSON.stringify(publishedProjects) },
-    plugins: [react(), tailwindcss(), productionPages(siteUrl, env.VITE_RESUME_URL?.trim())],
+    plugins: [react(), tailwindcss(), productionPages(siteUrl, env.VITE_RESUME_URL?.trim() || '/resume.pdf')],
   }
 })

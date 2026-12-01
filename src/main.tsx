@@ -203,7 +203,7 @@ function Contact() {
     <PageHeading label="Contact" title="Let's create something meaningful.">I'm interested in opportunities where creativity, technology, and strategic thinking come together to solve meaningful business challenges.</PageHeading>
     <div className="contact-layout">
       <div><p className="contact-location"><MapPin size={18} aria-hidden="true" /> Edmond, Oklahoma, USA</p>
-        {email ? <a className="text-link" href={`mailto:${email}`}>{email}</a> : <p className="muted">Professional contact details are pending verification.</p>}
+        {email ? <a className="text-link" href={`mailto:${email}`}>{email}</a> : <p className="muted">For professional inquiries, connect on LinkedIn.</p>}
         {publicProfile.linkedIn && <a className="text-link" href={publicProfile.linkedIn}>LinkedIn</a>}
         <div className="hero-actions"><ResumeLink download label={publicProfile.resume ? 'Download PDF résumé' : 'View Resume'} /></div>
       </div>

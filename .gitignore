@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.DS_Store
+.env.local
+.env
+.env.*.local
+src/projects.local.ts
+public/images/drafts/
